@@ -5,23 +5,23 @@ class Lekima < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/benmooo/lekima/releases/download/v0.14.0/lekima-0.14.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7ed8ae9d687ac74379e314bdbab58b6b2cbe5ae20c930eee3945a2ff8ac62461"
+      url "https://github.com/benmooo/lekima/releases/download/v0.15.0/lekima-0.15.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8ef87fff8fb6665632f3d7e0f46b0dbbb36472accf9792932bbf0a4b1b1d9812"
     end
     on_intel do
-      url "https://github.com/benmooo/lekima/releases/download/v0.14.0/lekima-0.14.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e977d9a0aa9bc8a8fbbb81327a882758c4a3c934e2df68f9579a8a1e737db06a"
+      url "https://github.com/benmooo/lekima/releases/download/v0.15.0/lekima-0.15.0-x86_64-apple-darwin.tar.gz"
+      sha256 "7f6324f1a4a02ec175d3275f236c6a08870001e0545234b0c2f2026a709931e9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/benmooo/lekima/releases/download/v0.14.0/lekima-0.14.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5f6a96f8d6aa751cb9593c9d678c11a87ed0c5ff0e807f2627af696196e2decc"
+      url "https://github.com/benmooo/lekima/releases/download/v0.15.0/lekima-0.15.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "90e5e747f8c08b632c1f5f5e91a2d6c7ea6f4c9ff9d2d19f6328cbe73dfc53b4"
     end
     on_intel do
-      url "https://github.com/benmooo/lekima/releases/download/v0.14.0/lekima-0.14.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bc3c3eab72e364f443ec48d0953d7e56600c2d5dcd9388d540215e0eaf95f11e"
+      url "https://github.com/benmooo/lekima/releases/download/v0.15.0/lekima-0.15.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "71e479455cba40b6ca47c038d1acb21a3261a9379b0491b6370fcd4f35421fcd"
     end
   end
 
